@@ -49,17 +49,65 @@ newsletter.
 Talks are grouped by conference year. When applying techniques from older
 talks, check their assumptions about hardware and compiler behavior.
 
+### 2026
+
+- C++Now: Matt Godbolt, [Benchmarking: It's About Time](https://www.youtube.com/watch?v=EU_nQh8wg5A) - What clocks and timers actually measure in a benchmark.
+- CppCon: Aryan Naraghi, [From 20 Nanoseconds to One: Optimizing Bishop, Rook, and Queen Move Generation in a Chess Engine](https://www.youtube.com/watch?v=i4XWhpoKPDs)
+- CppCon: Andrew Drakeford, [Same Bits Without Losing MIPS: Reproducible Numerics at Full Hardware Speed](https://www.youtube.com/watch?v=-5yzXMyyV98)
+
 ### 2025
 
 - CppCon: Vittorio Romeo, [More Speed & Simplicity: Practical Data-Oriented Design in C++](https://www.youtube.com/watch?v=SzjJfKHygaQ) - Designing around data layout and access patterns.
+- CppCon: Grischa Hauser, [CTRACK: C++ Performance Tracking and Bottleneck Discovery](https://www.youtube.com/watch?v=en4OQvZePqg)
+- CppCon: Hamish Morrison, [Building a High-Performance Binary Serialization Format with In-Place Modification](https://www.youtube.com/watch?v=pADE-7xfAH0)
 
 ### 2024
 
 - CppCon: David Gross, [When Nanoseconds Matter: Ultrafast Trading Systems in C++](https://www.youtube.com/watch?v=sX2nF1fW7kI) - Data structures, communication, and design choices for low latency.
+- CppCon: Olaf Krzikalla, [Vectorizing Computational Fluid Dynamics (CFD) Code in C++ Using std::simd](https://www.youtube.com/watch?v=r7T6JifMBkU)
+- CppCon: Michael A. Maniscalco, [Work Contracts: Rethinking Task-Based Concurrency and Parallelism for Low-Latency C++](https://www.youtube.com/watch?v=oj-_vpZNMVw)
+
+### 2023
+
+- CppCon: Oleksandr Bacherikov, [Is C++23 std::mdspan a Zero-overhead Abstraction?](https://www.youtube.com/watch?v=9fRnSQkpNGg)
+- CppCon: Shachar Shemesh, [Optimizing Away C++ Virtual Functions May Be Pointless](https://www.youtube.com/watch?v=i5MAXAxp_Tw)
+- CppCon: Ollivier Roberge, [Can C++ Data-Oriented Design Be Improved?](https://www.youtube.com/watch?v=s3LvIWhBOtQ)
+
+### 2022
+
+- CppCon: Sergey Slotin, [Optimizing Binary Search](https://www.youtube.com/watch?v=1RIPMQQRBWk)
+- CppCon: Parsa Amini, [Understanding Allocator Impact on Runtime Performance in C++](https://www.youtube.com/watch?v=Ctfbs6UVJ9Y)
+- CppCon: Andrew Drakeford, [Fast C++ by Using SIMD Types with Generic Lambdas and Filters](https://www.youtube.com/watch?v=sQvlPHuE9KY)
 
 ### 2021
 
 - CppCon: Fedor Pikus, [Branchless Programming in C++](https://www.youtube.com/watch?v=g-WPhYREFjk) - When removing branches helps, and when prediction or extra work changes the result.
+- CppCon: Joel Falcou and Denis Yaroshevskiy, [SIMD in C++20: EVE of a New Era](https://www.youtube.com/watch?v=WZGNCPBMInI) - Vectorized C++ with the EVE library.
+- CppCon: Michael Wong, Paul E. McKenney, and Maged Michael, [The Upcoming Concurrency TS Version 2 for Low-Latency and Lockless Synchronization](https://www.youtube.com/watch?v=ZrQ7dk5OXJU) - The proposal as it stood in 2021.
+
+### 2020
+
+- CppCon: Emery Berger, [Performance Matters](https://www.youtube.com/watch?v=koTf7u0v41o)
+- CppCon: Bob Steagall, *Adventures in SIMD-Thinking* ([part 1](https://www.youtube.com/watch?v=qejTqnxQRcw), [part 2](https://www.youtube.com/watch?v=qXleSwCCEvY))
+- CppCon: JF Bastien, [Just-in-Time Compilation](https://www.youtube.com/watch?v=tWvaSkgVPpA)
+
+### 2019
+
+- CppCon: Matt Kulukundis, [Abseil's Open Source Hashtables: 2 Years In](https://www.youtube.com/watch?v=JZE3_0qvrMg) - A follow-up to the 2017 hash table talk.
+- CppCon: Samy Al Bahra and Paul Khuong, [Abusing Your Memory Model for Fun and Profit](https://www.youtube.com/watch?v=N07tM7xWF1U)
+- CppCon: Matt Godbolt, [Path Tracing Three Ways: A Study of C++ Style](https://www.youtube.com/watch?v=HG6c4Kwbv4I)
+
+### 2018
+
+- CppCon: Fedor Pikus, [Design for Performance](https://www.youtube.com/watch?v=m25p3EtBua4)
+- CppCon: Alan Talbot, [Moving Faster: Everyday Efficiency in Modern C++](https://www.youtube.com/watch?v=EovBkh9wDnM)
+- C++Now: Malte Skarupke, [You Can Do Better than std::unordered_map: New Improvements to Hash Table Performance](https://www.youtube.com/watch?v=M2fKMP47slQ)
+
+### 2017
+
+- CppCon: Chandler Carruth, [Going Nowhere Faster](https://www.youtube.com/watch?v=2EWejmkKlxs)
+- CppCon: Matt Kulukundis, [Designing a Fast, Efficient, Cache-Friendly Hash Table, Step by Step](https://www.youtube.com/watch?v=ncHmEUmJZf4)
+- CppCon: Fedor Pikus, [C++ Atomics, from Basic to Advanced: What Do They Really Do?](https://www.youtube.com/watch?v=ZQFzMfHIxng)
 
 ### 2016
 
