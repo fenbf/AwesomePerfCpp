@@ -285,6 +285,7 @@ cache, and compare the results with what you see in the application.
 - [mimalloc](https://github.com/microsoft/mimalloc) - General-purpose allocator. Compare throughput and memory use in your application and check what it takes to adopt.
 - [oneTBB](https://github.com/uxlfoundation/oneTBB) - Task-based parallelism, concurrent containers, and scalable allocation facilities.
 - [simdjson](https://github.com/simdjson/simdjson) - SIMD JSON parser that selects an implementation at runtime. The project documents how it benchmarks parsing.
+- [UltrafastSecp256k1](https://github.com/shrec/UltrafastSecp256k1) - High-performance `secp256k1` engine with CPU, CUDA, OpenCL, embedded, and WebAssembly targets, plus broad benchmarking and validation tooling.
 
 ## Books
 
