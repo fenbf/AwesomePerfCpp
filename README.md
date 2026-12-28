@@ -152,6 +152,7 @@ update, or edition year. Undated articles follow.
 ### Measurement and profiling
 
 - [How to microbenchmark](https://abseil.io/fast/75), Chris Kennelly (2023, updated 2025) - Designing a benchmark around a production workload and interpreting its results.
+- [Performance Hints](https://abseil.io/fast/hints.html), Jeff Dean and Sanjay Ghemawat (2023, updated 2025) - General principles and specific techniques for tuning a single binary, from estimation and measurement to memory layout, allocation, and synchronization.
 - [Strobelight: A profiling service built on open source technology](https://engineering.fb.com/2025/01/21/production-engineering/strobelight-a-profiling-service-built-on-open-source-technology/), Meta engineering (2025) - Production profiling, symbolization, and feedback-directed optimization at fleet scale.
 - [Memory Profiling Part 1: Introduction](https://easyperf.net/blog/2024/02/12/Memory-Profiling-Part1), Denis Bakhvalov (2024) - A series on footprint, memory accesses, and hardware-level bottlenecks.
 - [Micro benchmarking libraries for C++](https://www.cppstories.com/2016/01/micro-benchmarking-libraries-for-c/), Bartłomiej Filipek (2016) - Historical comparison of C++ microbenchmarking libraries. Check maintenance status before adopting a library.
